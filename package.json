@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "techbid:build": "node techbid-a4/tools/build-pages.mjs",
+    "techbid:serve": "node techbid-a4/tools/dev-server.mjs"
+  },
+  "dependencies": {
+    "docx": "^9.6.0"
+  }
+}

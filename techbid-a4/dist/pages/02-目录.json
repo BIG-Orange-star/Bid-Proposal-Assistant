@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "title": "目录",
+    "leftLabel": "目录",
+    "projectName": "浙江省全民健身中心工程施工总承包项目",
+    "chapter": "",
+    "section": "",
+    "subtitle": "",
+    "company": "XXXXXXXX 公司",
+    "tabs": [
+      { "label": "第一篇", "active": true },
+      { "label": "第二篇" },
+      { "label": "第三篇" },
+      { "label": "第四篇" }
+    ],
+    "pageNo": 2,
+    "pageTotal": 19
+  },
+  "modules": [
+    {
+      "type": "toc",
+      "title": "目 录",
+      "grid": { "col": 1, "row": 1, "colSpan": 24, "rowSpan": 18 },
+      "items": [
+        { "name": "第一章  总体施工部署方案", "page": "2" },
+        { "name": "  第一节  工程概况和承包范围", "page": "2" },
+        { "name": "  第二节  施工重点、难点分析", "page": "24" },
+        { "name": "  第三节  施工目标及风险分析", "page": "28" },
+        { "name": "  第四节  各单位工程/子单位工程开竣工顺序", "page": "31" },
+        { "name": "  第五节  项目管理组织机构形式", "page": "34" },
+        { "name": "  第六节  施工准备", "page": "38" },
+        { "name": "  第七节  施工总体部署", "page": "41" },
+        { "name": "  第八节  与专业分包、设计、监理及建设单位协调配合管理措施", "page": "47" }
+      ]
+    }
+  ]
+}
+

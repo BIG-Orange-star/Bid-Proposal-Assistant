@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "title": "钢结构介绍",
+    "leftLabel": "工程综述",
+    "projectName": "浙江省全民健身中心工程施工总承包项目",
+    "chapter": "第二章",
+    "section": "第二节",
+    "subtitle": "钢结构介绍",
+    "company": "XXXXXXXX 公司",
+    "tabs": [
+      { "label": "第一篇", "active": true },
+      { "label": "第二篇" },
+      { "label": "第三篇" },
+      { "label": "第四篇" }
+    ],
+    "pageNo": 4,
+    "pageTotal": 19
+  },
+  "modules": [
+    {
+      "type": "imageCard",
+      "grid": { "col": 1, "row": 1, "colSpan": 14, "rowSpan": 9 },
+      "caption": "典型楼层钢柱分布",
+      "placeholderText": "放置 assets/steel-column.jpg"
+    },
+    {
+      "type": "imageCard",
+      "grid": { "col": 1, "row": 10, "colSpan": 14, "rowSpan": 9 },
+      "caption": "典型楼层钢梁分布",
+      "placeholderText": "放置 assets/steel-beam.jpg"
+    },
+    {
+      "type": "imageCard",
+      "grid": { "col": 15, "row": 1, "colSpan": 10, "rowSpan": 12 },
+      "caption": "桁架分段示意（示例）",
+      "placeholderText": "放置 assets/truss-segments.jpg"
+    },
+    {
+      "type": "noteList",
+      "title": "钢结构介绍要点（示例）",
+      "grid": { "col": 15, "row": 13, "colSpan": 10, "rowSpan": 6 },
+      "items": [
+        { "no": "1", "text": "钢结构钢柱可分为三种类型（示例）：型钢混凝土柱、钢管混凝土柱、普通框架柱。" },
+        { "no": "2", "text": "钢结构钢梁主要用于连接钢柱与桁架，形成建筑楼面体系（示例），主要采用H型钢。 " },
+        { "no": "3", "text": "桁架主要采用箱型构件焊接组合，桁架由上弦、下弦、腹杆等组成（示例）。" }
+      ]
+    }
+  ]
+}
+

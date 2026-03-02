@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "各专业工程概况",
+    "leftLabel": "工程综述",
+    "projectName": "浙江省全民健身中心工程施工总承包项目",
+    "chapter": "第二章",
+    "section": "第一节",
+    "subtitle": "建设设计概况 / 各专业工程概况",
+    "company": "XXXXXXXX 公司",
+    "tabs": [
+      { "label": "第一篇", "active": true },
+      { "label": "第二篇" },
+      { "label": "第三篇" },
+      { "label": "第四篇" }
+    ],
+    "pageNo": 3,
+    "pageTotal": 19
+  },
+  "modules": [
+    {
+      "type": "infoTable",
+      "title": "建设设计概况",
+      "grid": { "col": 1, "row": 1, "colSpan": 14, "rowSpan": 5 },
+      "rows": [
+        { "key": "总建", "value": "200628㎡" },
+        { "key": "层数", "value": "地下停车及设备用房地下3层，地上主楼为11层。" },
+        { "key": "高度", "value": "建筑高度 64.0m" },
+        { "key": "类型", "value": "主楼为一类高层民用建筑" },
+        { "key": "等级", "value": "耐火等级：主楼一级；地下室二级（示例）" }
+      ]
+    },
+    {
+      "type": "kpiTable",
+      "title": "各专业工程概况（示例）",
+      "grid": { "col": 15, "row": 1, "colSpan": 10, "rowSpan": 9 },
+      "columns": [
+        { "key": "level", "title": "层数" },
+        { "key": "area", "title": "建筑面积", "align": "right" },
+        { "key": "height", "title": "层高", "align": "right" }
+      ],
+      "rows": [
+        { "level": "RF", "area": "6803㎡", "height": "2.60m" },
+        { "level": "11F", "area": "8362㎡", "height": "3.95m" },
+        { "level": "10F", "area": "11147㎡", "height": "3.90m" },
+        { "level": "9F", "area": "15303㎡", "height": "3.90m" },
+        { "level": "BF", "area": "2874㎡", "height": "6.25m" },
+        { "level": "7F", "area": "18270㎡", "height": "5.75m" },
+        { "level": "6F", "area": "3525㎡", "height": "5.25m" },
+        { "level": "4F", "area": "12669㎡", "height": "8.10m" },
+        { "level": "3F", "area": "18270㎡", "height": "5.40m" }
+      ]
+    },
+    {
+      "type": "imageCard",
+      "grid": { "col": 1, "row": 6, "colSpan": 4, "rowSpan": 13 },
+      "caption": "建筑单体功能解析图",
+      "placeholderText": "放置 assets/function-slice.jpg"
+    },
+    {
+      "type": "imageCard",
+      "grid": { "col": 5, "row": 10, "colSpan": 14, "rowSpan": 9 },
+      "caption": "建筑单体功能分布图",
+      "placeholderText": "放置 assets/function-distribution.jpg"
+    },
+    {
+      "type": "calloutStack",
+      "title": "功能分区说明（示例）",
+      "grid": { "col": 19, "row": 10, "colSpan": 6, "rowSpan": 9 },
+      "items": [
+        { "tone": "warm", "title": "九层~十一层", "body": "活动健身区、智力运动中心、科学健身指导中心等（示例）。" },
+        { "tone": "gold", "title": "三层~八层", "body": "羽毛球、篮球、综合训练、观赛看台等（示例）。" },
+        { "tone": "mint", "title": "一层~二层", "body": "入口门厅、文化科普展廊、培训及配套用房等（示例）。" },
+        { "tone": "ice", "title": "地下层", "body": "停车、设备用房、人防及配套空间等（示例）。" }
+      ]
+    }
+  ]
+}
+

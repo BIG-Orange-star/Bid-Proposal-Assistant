@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "outputDirectory": "dist",
+  "buildCommand": "node tools/build-pages.mjs",
+  "devCommand": "node tools/dev-server.mjs",
+  "framework": null
+}

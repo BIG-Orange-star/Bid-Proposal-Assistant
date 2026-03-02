@@ -1,0 +1,11 @@
+{
+  "name": "techbid-a4",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node tools/build-pages.mjs",
+    "start": "node tools/dev-server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

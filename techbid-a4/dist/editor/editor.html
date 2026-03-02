@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>techbid-a4 编辑器</title>
+    <link rel="stylesheet" href="./editor.css" />
+    <link rel="stylesheet" href="../theme.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="rail">
+        <div class="group">
+          <div class="h">
+            <div class="ttl">组件库</div>
+            <div class="kbd">拖拽到画布</div>
+          </div>
+          <div class="palette" id="palette"></div>
+        </div>
+        <div class="group">
+          <div class="h">
+            <div class="ttl">页面</div>
+          </div>
+          <label>载入样例页面</label>
+          <select id="pageSelect"></select>
+          <label>缩放</label>
+          <input id="zoom" type="range" min="55" max="120" value="92" />
+          <div class="hint" style="margin-top:8px">画布是 A4 横版固定尺寸。打印导出 PDF 时建议缩放回 100%。</div>
+        </div>
+      </aside>
+
+      <main class="center">
+        <div class="topbar">
+          <div class="brand">
+            <div class="dot"></div>
+            <div class="t">techbid-a4 编辑器（A4 横版固定尺寸）</div>
+          </div>
+          <div class="actions">
+            <button class="primary" id="btnExportJson">下载 JSON</button>
+            <button class="primary" id="btnExportHtml">下载 HTML</button>
+            <label class="btn" for="importJson">导入 JSON</label>
+            <input id="importJson" type="file" accept="application/json" style="display:none" />
+            <button class="danger" id="btnClear">清空模块</button>
+          </div>
+        </div>
+
+        <div class="canvas-wrap">
+          <div class="stage">
+            <div class="a4shell" id="shell">
+              <div class="overlay-grid" id="gridOverlay"></div>
+              <div class="print-stage" style="padding:0;background:none">
+                <div class="page" id="pageRoot" style="box-shadow: var(--shadow)"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <aside class="right">
+        <div class="group">
+          <div class="h">
+            <div class="ttl">属性</div>
+            <div class="kbd" id="selMeta">未选择</div>
+          </div>
+          <div id="inspector" class="hint">点击画布中的模块进行编辑；拖拽模块顶部条可移动位置。</div>
+        </div>
+        <div class="group">
+          <div class="h">
+            <div class="ttl">操作提示</div>
+          </div>
+          <div class="hint">
+            1）从左侧组件库拖拽到画布放置<br />
+            2）选中模块后，右侧可编辑内容与栅格位置<br />
+            3）导出 HTML 后可直接浏览器打印为 PDF
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <script type="module" src="./editor.js"></script>
+  </body>
+</html>
+

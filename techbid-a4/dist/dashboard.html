@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>链企 AI - 你的标书助手</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="app-container">
+    <aside class="sidebar">
+      <div class="logo-area">
+        <div class="logo-icon"></div>
+        <span>捷迹标研</span>
+      </div>
+      <nav class="nav-menu">
+        <a class="nav-item active"><i class="fas fa-pen-fancy" style="margin-right: 8px;"></i> 标书写作</a>
+        <a class="nav-item"><i class="fas fa-folder" style="margin-right: 8px;"></i> 我的标书</a>
+        <a class="nav-item"><i class="fas fa-book" style="margin-right: 8px;"></i> 标书模板库</a>
+        <a class="nav-item"><i class="fas fa-brain" style="margin-right: 8px;"></i> 企业知识库</a>
+        <a class="nav-item"><i class="fas fa-bullhorn" style="margin-right: 8px;"></i> 企业公告</a>
+        <a class="nav-item"><i class="fas fa-file-alt" style="margin-right: 8px;"></i> 标书示例</a>
+        <a class="nav-item"><i class="fas fa-chalkboard-teacher" style="margin-right: 8px;"></i> 标书培训</a>
+        <a class="nav-item"><i class="fas fa-user-friends" style="margin-right: 8px;"></i> 用户公告</a>
+        <a class="nav-item"><i class="fas fa-fire" style="margin-right: 8px;"></i> 热门词汇</a>
+      </nav>
+      <div class="upgrade-btn">
+        <i class="fas fa-crown"></i> 升级企业版
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="top-bar">
+        <div class="top-nav-links">
+          <a href="#" class="top-link"><i class="fas fa-user-plus"></i> 代理招募</a>
+          <a href="#" class="top-link"><i class="fas fa-star"></i> 收藏网站</a>
+          <a href="#" class="top-link"><i class="fas fa-headset"></i> 联系客服</a>
+          <a href="#" class="top-link"><i class="fas fa-file-invoice"></i> 开发票</a>
+          <a href="#" class="top-link"><i class="fas fa-gem"></i> 开通会员</a>
+        </div>
+        <button class="login-btn">登录</button>
+      </header>
+
+      <div class="promo-banner">
+        <i class="fas fa-gift"></i> 企业版前100名下单享8折优惠！
+      </div>
+
+      <div class="hero-section">
+        <h1 class="hero-title">链企 AI，你的标书助手</h1>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="card-icon icon-blue"><i class="fas fa-pen"></i></div>
+          <div class="card-title">按招标评分点写</div>
+          <div class="card-desc">精准响应评分点，轻松完成标书</div>
+          <div class="card-tags">
+            <span class="tag">工程策划篇</span>
+            <span class="tag">行业竞品、经营策略等</span>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="card-icon icon-green"><i class="fas fa-list"></i></div>
+          <div class="card-title">按标书目录写</div>
+          <div class="card-desc">上传章节目录，AI帮你写正文</div>
+          <div class="card-tags">
+            <span class="tag">工程规范</span>
+            <span class="tag">目录结构建议</span>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="card-icon icon-cyan"><i class="fas fa-magic"></i></div>
+          <div class="card-title">编写 专项章节</div>
+          <div class="card-desc">精细编写章节，提升内容质量</div>
+          <div class="card-tags">
+            <span class="tag">内容优化梳理</span>
+            <span class="tag">AI诊断</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="quick-actions">
+        <div class="action-pill dark">AI生图</div>
+        <div class="action-pill">批量配图</div>
+        <div class="action-pill">组织架构图</div>
+        <div class="action-pill">时间轴</div>
+        <div class="action-pill">复杂流程图</div>
+        <div class="action-pill">施工横道图</div>
+      </div>
+
+      <div class="chat-area">
+        <div style="margin-bottom: 8px; font-weight: bold; color: #722ed1; display: flex; align-items: center; gap: 6px;">
+          <i class="fas fa-sparkles"></i> AI标书图片创作
+        </div>
+        <textarea class="chat-input" placeholder="请输入生图提示词..."></textarea>
+        <div class="chat-tools">
+          <div class="tool-left">
+            <div class="tool-item"><i class="fas fa-image"></i> AI生图</div>
+            <div class="tool-item"><i class="fas fa-magic"></i> 提示词优化</div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 12px;">
+            <span style="font-size: 12px; color: #999;">0/10000</span>
+            <button class="generate-btn">开始生图<br><span style="font-size: 10px; font-weight: normal;">预计消耗点数1</span></button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

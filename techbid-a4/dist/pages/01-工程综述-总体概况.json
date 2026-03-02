@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "工程综述",
+    "leftLabel": "工程综述",
+    "projectName": "浙江省全民健身中心工程施工总承包项目",
+    "chapter": "第一章",
+    "section": "第一节",
+    "subtitle": "项目基本情况 / 工程总体概况",
+    "company": "XXXXXXXX 公司",
+    "tabs": [
+      { "label": "第一篇", "active": true },
+      { "label": "第二篇" },
+      { "label": "第三篇" },
+      { "label": "第四篇" },
+      { "label": "第五篇" },
+      { "label": "第六篇" },
+      { "label": "第七篇" },
+      { "label": "第八篇" }
+    ],
+    "pageNo": 1,
+    "pageTotal": 19
+  },
+  "modules": [
+    {
+      "type": "infoTable",
+      "title": "项目基本情况",
+      "grid": { "col": 1, "row": 1, "colSpan": 14, "rowSpan": 9 },
+      "rows": [
+        { "key": "地址", "value": "杭州市体育场路 153 号" },
+        { "key": "工期", "value": "总工期：**1590** 个日历天；计划开工：2022年2月25日；计划竣工：2026年7月3日" },
+        { "key": "质量", "value": "符合现行国家有关工程施工质量验收规范和标准要求，一次性验收合格，确保“钱江杯”，争创国家级奖项。" },
+        { "key": "安全", "value": "严格执行地方及行业要求，争创省级安全文明标化工地，确保“钱江杯”。" },
+        { "key": "规模", "value": "规划用地面积 31348.0㎡，总建筑面积 200628㎡（地上 123715㎡，地下 76913㎡）。" },
+        { "key": "范围", "value": "总承包范围内建筑、结构、装饰、安装等施工内容（示例）。" }
+      ]
+    },
+    {
+      "type": "kpiTable",
+      "title": "主要经济技术指标",
+      "grid": { "col": 15, "row": 1, "colSpan": 10, "rowSpan": 6 },
+      "columns": [
+        { "key": "name", "title": "指标" },
+        { "key": "value", "title": "数值", "align": "right" }
+      ],
+      "rows": [
+        { "name": "健身活动中心", "value": "BB754.7㎡" },
+        { "name": "智力运动中心", "value": "1027.2㎡" },
+        { "name": "亚运体育综合中心", "value": "1458.3㎡" },
+        { "name": "智慧体育馆中心", "value": "5936.5㎡" },
+        { "name": "运动康复中心", "value": "5824.2㎡" },
+        { "name": "科学健身指导中心", "value": "6465.6㎡" }
+      ]
+    },
+    {
+      "type": "imageCard",
+      "grid": { "col": 15, "row": 7, "colSpan": 10, "rowSpan": 4 },
+      "caption": "南侧立面效果图",
+      "placeholderText": "放置 assets/render-south.jpg"
+    },
+    {
+      "type": "imageCard",
+      "grid": { "col": 15, "row": 11, "colSpan": 10, "rowSpan": 4 },
+      "caption": "北侧立面效果图",
+      "placeholderText": "放置 assets/render-north.jpg"
+    },
+    {
+      "type": "imageCard",
+      "grid": { "col": 1, "row": 10, "colSpan": 14, "rowSpan": 9 },
+      "caption": "区位分析图",
+      "placeholderText": "放置 assets/map.jpg"
+    },
+    {
+      "type": "imageCard",
+      "grid": { "col": 15, "row": 15, "colSpan": 10, "rowSpan": 4 },
+      "caption": "项目总体鸟瞰图",
+      "placeholderText": "放置 assets/aerial.jpg"
+    }
+  ]
+}
+
